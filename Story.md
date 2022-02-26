@@ -1,4 +1,4 @@
-** Characters
+*** Characters
 * Queen Marika
 * Godwyn the Knight
     * died on the Night of the Black Knives
