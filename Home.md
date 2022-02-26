@@ -17,6 +17,20 @@ If you select any of the classes, it will take you to the full character creator
 <dl>
   <dt>Vigor</dt>
   <dd>Impacts HP, fire resistance and immunity</dd>
+  <dt>Mind</dt>
+  <dd>Impacts FP, focus</dd>
+  <dt>Endurance</dt>
+  <dd>Impacts stamina, robustness, and ability to carry heavy equipment</dd>
+  <dt>Strength</dt>
+  <dd>Required for heavy armaments, boost attack power of strength-scaling weapons, improves physical defense.</dd>
+  <dt>Dexterity</dt>
+  <dd>Required for advanced armaments, boost attack power of advanced armaments, reduce spell cast time, soften falls, and makes it harder to get knocked off horse.</dd>
+  <dt>Intelligence</dt>
+  <dd>Perform glintstone sorceries. Boost magic power of intelligence-scaling sorceries. Improves magic resistance.</dd>
+  <dt>Faith</dt>
+  <dd>Perform sacred incarnations. Boost magic power of faith-scaling incarnations.</dd>
+  <dt>Arcane</dt>
+  <dd>Contributes to discovery, holy defense, vitality, and some sorceries.</dd>
 </dl>
 
 
