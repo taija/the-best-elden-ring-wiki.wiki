@@ -13,6 +13,12 @@ Torrent
     * Spirit horse
 
 ## Enemies
+* Teardrop Scarabs
+    * Not an enemy in a classic sense (they won't damage you) but killing them does replenish flasks that match the type of scarab
+    * Crimson Teardrop Scarabs
+        * Replenish HP
+    * Cerulean Teardrop Scarabs
+        * Replenish FP
 
 ## Additional Notes
 * Sites of grace
