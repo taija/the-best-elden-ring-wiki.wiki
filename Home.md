@@ -1,5 +1,5 @@
 ## Notes on beginning:
-If you select any of the classes, it will take you to the full character creator screen, which will let you change your class, and shows your more info!
+If you select any of the classes, it will take you to the full character creator screen, which will let you change your class, and shows your more info! You also must choose a keepsake.
 
 ## Classes
 |              | Vagabond | Warrior | Hero | Bandit | Astrologer | Prophet | Samurai | Prisoner | Confessor | Wretch |
@@ -33,5 +33,24 @@ If you select any of the classes, it will take you to the full character creator
   <dd>Contributes to discovery, holy defense, vitality, and some sorceries.</dd>
 </dl>
 
-
-***
+## Keepsakes
+<dl>
+  <dt>Crimson Amber Medallion</dt>
+  <dd>Increases max HP</dd>
+  <dt>Land Between Rune</dt>
+  <dd>Gain runes</dd>
+  <dt>Golden Seed</dt>
+  <dd>Reinforce sacred flasks</dd>
+  <dt>Fanged Imp Arches</dt>
+  <dd>Hold spirits</dd>
+  <dt>Cracked Pot</dt>
+  <dd>Container for thrown items</dd>
+  <dt>Stoneward Key</dt>
+  <dd>Breaks the seal on imp statues. Can only be used once.</dd>
+  <dt>Bewitching Branch</dt>
+  <dd>Five (5) branches with beguiling power.</dd>
+  <dt>Boiled Prawn</dt>
+  <dd>Increase physical damage negation</dd>
+  <dt>Shabriri's Woe</dt>
+  <dd>Attracts aggression of enemies.</dd>
+</dl>
