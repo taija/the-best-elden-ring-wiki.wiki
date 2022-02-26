@@ -11,3 +11,10 @@
     * The all-knowing
 Torrent
     * Spirit horse
+
+## Additional Notes
+* Sites of grace
+    * Allow for fast travel between discovered sites of grace.
+    * Rest to restore HP, FP, cleanse all ailments and refill sacred flasks. Most enemies you defeated will be revived.
+* Statues of Marika
+    * Revive at a statue instead of a site of grace.
