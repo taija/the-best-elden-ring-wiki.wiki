@@ -12,6 +12,8 @@
 Torrent
     * Spirit horse
 
+## Enemies
+
 ## Additional Notes
 * Sites of grace
     * Allow for fast travel between discovered sites of grace.
