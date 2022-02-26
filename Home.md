@@ -14,4 +14,10 @@ If you select any of the classes, it will take you to the full character creator
 | Faith        | 9        | 8       | 8    | 8      | 7          | 16      | 8       | 6        | 14       | 10     |
 | Arcane       | 7        | 9       | 11   | 14     | 9          | 10      | 8       | 9        | 9        | 10     |
 
+<dl>
+  <dt>Vigor</dt>
+  <dd>Impacts HP, fire resistance and immunity</dd>
+</dl>
+
+
 ***
