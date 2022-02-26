@@ -1,3 +1,13 @@
+Open the doors to reveal Limgrave. This is the first location in The Lands Between to explore. Exit the castle and talk with apparition. They will inform you about the lands.
+
+Explore the area around the castle you just came out of.
+* Behind the castle
+    * You can kill eagles (best done by using arrows, which won't scare them away) to gain flight pinion
+    * Kill rodents to gain beast bones, which are used in crafting darts
+* You will also encounter common flowers to use in crafting
+    * Erdleaf Flower - used to craft Furlcalling finger remedy, which must be used to activate multiplayer
+
+
 ## Church of Elleh
 Merchant and smithing
 
