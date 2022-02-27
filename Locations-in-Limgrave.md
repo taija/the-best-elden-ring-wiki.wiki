@@ -29,7 +29,7 @@ Behind the camp there is a **Site of Grace**. Discover it. You will activate a c
     * If you choose to enter the camp through the right, you will encounter three (3) guards and a dog on the right. One of the guards does not move while the other two do, one of them with a dog.
 
 ## Stormgate [(3)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
-Found by going left at the fork where Gatefront Ruins is located. 
+Found by going left at the fork where Gatefront Ruins is located.
 
 There are archers on both sides (somewhat hidden), and a tempting item in the middle. Look up!! There is a huge troll far above who will jump down as soon as you approach. You can lure him out through the gate to fight, but rushing through on your horse is a better bet!
 
