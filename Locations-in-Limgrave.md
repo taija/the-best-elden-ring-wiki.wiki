@@ -53,6 +53,8 @@ The stone giant has impressive range but is slow. You can get a couple hits in w
 
 You can now go to the ruins. Approach them on the right side to find a path that leads up. Go up the ruins. At the furthest side of the top is an NPC sitting cross-legged. Pick up the item they hold. It is the gesture **Crossed Legs**.
 
+Go further past the ruins. You will see a flock of eagles sitting near a half-shaped bowl. There is an item in front. Go get it. It is **Starlight Shards**.
+
 Follow the road straight. You will encounter a pack of wolves. After killing the wolves continue straight until you see a shack on the right. 
 
 ## Stormhill Shack [(4)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
