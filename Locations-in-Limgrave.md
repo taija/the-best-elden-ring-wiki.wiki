@@ -63,7 +63,9 @@ You can cut through Liurnia Lake from Liurnia Lake shore. You may also be able t
 ## Gate town bridge
 Keep going on past Liurnia highway north. 
 
-Cool stuff nearby: From Gate Town Bridge campfire, go due east. At the base of the cliffs, there is a whirlwhind thing. Get on your horse, go into it, and jump! It will take you to the top of the cliffs. Once you are there, there are some items nearby. Go north, and you will find a lake/bog with a mini-boss. Skirt around the west of the lake (towards the hexagonal building). On the south side of the building, you will find more cliffs, going down. There are huge platforms sticking out. With some careful horseback jumping, you can make your way to the bottom,  and find Jarburg, and a campfire. Jarburg seems to be inhabited by jars! The can be targeted, but don't seem hostile. 
+## Jarburg
+
+From Gate Town Bridge campfire, go due east. At the base of the cliffs, there is a whirlwhind thing. Get on your horse, go into it, and jump! It will take you to the top of the cliffs. Once you are there, there are some items nearby. Go north, and you will find a lake/bog with a mini-boss. Skirt around the west of the lake (towards the hexagonal building). On the south side of the building, you will find more cliffs, going down. There are huge platforms sticking out. With some careful horseback jumping, you can make your way to the bottom,  and find Jarburg, and a campfire. Jarburg seems to be inhabited by jars! The can be targeted, but don't seem hostile. 
 
 ## Caves
 ### Stormfront Catacombs
