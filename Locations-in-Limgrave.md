@@ -31,7 +31,19 @@ Behind the camp there is a **Site of Grace**. Discover it. You will activate a c
 ## Stormgate [(3)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 Found by going left at the fork where Gatefront Ruins is located.
 
-There are archers on both sides (somewhat hidden), and a tempting item in the middle. Look up!! There is a huge troll far above who will jump down as soon as you approach. You can lure him out through the gate to fight, but rushing through on your horse is a better bet!
+There are archers on both sides (somewhat hidden), and a tempting item in the middle. It's a **Lumps of Flesh** Look up!! There is a huge troll far above who will jump down as soon as you approach. You can lure him out through the gate to fight, but rushing through on your horse is a better bet!
+
+The troll has some range with the damage it deals, and you may get knocked by a blow but it should not engage any closer. There are additional guards up the hill you can choose to engage, but they can also be run by.
+
+If you engage the troll, he can be baited to leave the area where the archers are. It can be helpful to 1 v 1 him, which is possible.
+* Troll Moves
+    * Swipe with left arm, then pound the ground with right. This is his most basic attack and what he'll generally start off with. Wait for that right arm to hit the ground then engage.
+    * Sword moves. Eventually the troll will pull out the sword and be more aggressive with it. The most intimidating move is when he puts it into the ground and draws it fast at you. If you're far enough away, it's an easy evade.
+
+Resting at a site of grace will cause troll to reappear.
+
+Engage the archers on both sides. One of them should drop a **heavy crossbow**. You can now use all the **bolts** you pick up throughout your travels.
+
 
 ## Stormhill Shack [(4)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 
