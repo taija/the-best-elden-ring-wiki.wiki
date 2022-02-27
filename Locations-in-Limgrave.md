@@ -42,7 +42,9 @@ If you engage the troll, he can be baited to leave the area where the archers ar
 
 Resting at a site of grace will cause troll to reappear.
 
-Engage the archers on both sides. One of them should drop a **heavy crossbow**. You can now use all the **bolts** you pick up throughout your travels.
+Engage the archers on both sides. One of them should drop a **heavy crossbow**. You can now use all the **bolts** you pick up throughout your travels. The crossbow only shoots one bolt per action and must be reloaded between shots. This requires you to press the same button you would use to fire the bolt you want to fire. Make sure to take this into account when engaging enemies.
+
+Further up the hill are more enemies. Three have shields and one is just a goon. Engage however you wish.
 
 
 ## Stormhill Shack [(4)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
