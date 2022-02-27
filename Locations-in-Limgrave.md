@@ -30,6 +30,18 @@ Behind the camp there is a **Site of Grace**. Discover it. You will activate a c
 
 
 ## Caves
-* In the northwest of the map (go left from church, following edge of green on map north. Stormfront Catacombs.
+### Stormfront Catacombs
+In the northwest of the map (go left from church, following edge of green on map north.
 
+#### Boss: Watchdog of the old lords. 
+Looks like a cat!
+Major attacks:
+1. rises up in the air, and butt-slams. Does AOE damage. Roll backward as soon as it rises, and keep rolling. Usually 2 rolls before it slams. It can get caught on pillars, use this to your advantage!
+2. Fire breathing- pay attention to mouth glow, and get plenty of range ASAP. Good time to attack with ranged weapon. 
+3. Overhand Stike. Goes up on hind legs, and slowly walks towards you, then brings down sward. Just lock on, and back up- you will be out of range if you keep moving. After it strikes, it will slowly return to sitting- this is your chance to get a charge attack in! 
+
+Strategy:
+Just wait for the #3 attack, punish it, and repeat!
+
+### Tunnels of Limgrave
 * At the far northern point of the main body of water. Beware of giant crab in the water! Lift goes down to Tunnels of Limgrave.
