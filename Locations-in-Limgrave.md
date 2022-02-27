@@ -46,10 +46,18 @@ Engage the archers on both sides. One of them should drop a **heavy crossbow**. 
 
 Further up the hill are more enemies. Three have shields and one is just a goon. Engage however you wish.
 
+## Stormhill
+Follow the road through Stormgate to enter Stormhill. To the west are a set of ruins. Be careful, there is a large stone giant there. He will look inanimate but pop up as soon as you approach.
+
+Follow the road straight. You will encounter a pack of wolves. After killing the wolves continue straight until you see a shack on the right. 
 
 ## Stormhill Shack [(4)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 
-Follow the road through Stormgate, and up the hill. There is a spot of grace, and a shack with a young woman, who has very creepy things to say about her friends, who have all been turned into Chimera. 
+There is a spot of grace, an item, and a shack with a young woman, who has very creepy things to say about her friends, who have all been turned into Chimera. Retrieve the item, the **Stonesword Key**. The woman gives you the **Sitting Sideways** gesture. Awesome.
+
+If you continue to talk with her you also receive the **Spirit Jellyfish Ashes**. 
+
+She mentions her friends are at Stormveil Castle.
 
 ### Quest: Chimeras
 Keep taking to woman in shack, and she'll give you a quest to find her Chimera friends, and tell them she misses them. 
