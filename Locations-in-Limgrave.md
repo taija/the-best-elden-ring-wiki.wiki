@@ -56,7 +56,7 @@ There is also a doorway to the castle. There are some items, and a ladder up to 
 
 ## Liurnia Lake Shore
 
-From Church of Irith, follow the road northwest. TO DO - add detail.
+From Church of Irith, follow the road northwest.  There is a sign in this area with three humanoid mobs on all fours. They do a bunch of damage, but there is a map at the base of the sign if you beat them. **TO DO - add detail.**
 
 ## Liurnia Highway North
 
