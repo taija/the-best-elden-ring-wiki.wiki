@@ -76,6 +76,8 @@ This is the main boss area. Follow the road from Stormhill Shack up and east. Th
 Recommended route:
 As soon as you go around the horseshoe, leave the road, going left. Go through the bushes, picking off guards, until you get to the top of the hill. Then, take out the guard with the artillery, and go through the gate
 
+After you clear the fireball launcher thing (and the guards around it), proceed into the castle. There is a site of grace to the left, not long after you enter the castle.
+
 ## Bridge to Lake Facing Cliffs [(11)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 Instead of following the main road as it curves left after leaving Stormhill Shack, you can go straight instead. There is a trail, which opens up to a road again soon! There is a bridge with a gargoyle woman who will read your fortune. 
 
