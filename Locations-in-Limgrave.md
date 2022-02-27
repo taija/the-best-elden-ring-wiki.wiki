@@ -40,6 +40,9 @@ Follow the road through Stormgate, and up the hill. There is a spot of grace, an
 ## Stormhill Castle
 This is the main boss area. Follow the road from Stormhill Shack up and east. There are guards. Once you get the the big hill, be VERY CAREFUL! There is a guard at the very top of the hill with a fireball launcher thing.
 
+Recommended route:
+As soon as you go around the horseshoe, leave the road, going left. Go through the bushes, picking off guards, until you get to the top of the hill. Then, take out the guard with the artillery, and go through the gate
+
 ## Bridge to Lake Facing Cliffs
 Instead of following the main road as it curves left after leaving Stormhill Shack, you can go straight instead. There is a trail, which opens up to a road again soon! There is a bridge with a gargoyle woman who will read your fortune. 
 
@@ -49,8 +52,18 @@ Once you get to the top you'll find a place of grace, along with the Church of I
 
 There is also a doorway to the castle. There are some items, and a ladder up to a throne room, but the door to the rest of the area seems locked. 
 
-Recommended route:
-As soon as you go around the horseshoe, leave the road, going left. Go through the bushes, picking off guards, until you get to the top of the hill. Then, take out the guard with the artillery, and go through the gate
+## Liurnia Lake Shore
+
+From Church of Irith, follow the road northwest. TO DO - add detail.
+
+## Liurnia Highway North
+
+You can cut through Liurnia Lake from Liurnia Lake shore. You may also be able to get in from the south. There is set of ruines (purified ruines), with an underground area like the other ones. It is hidden under a plank door - rolling will break it and let you through. 
+
+## Gate town bridge
+Keep going on past Liurnia highway north. 
+
+Cool stuff nearby: From Gate Town Bridge campfire, go due east. At the base of the cliffs, there is a whirlwhind thing. Get on your horse, go into it, and jump! It will take you to the top of the cliffs. Once you are there, there are some items nearby. Go north, and you will find a lake/bog with a mini-boss. Skirt around the west of the lake (towards the hexagonal building). On the south side of the building, you will find more cliffs, going down. There are huge platforms sticking out. With some careful horseback jumping, you can make your way to the bottom,  and find Jarburg, and a campfire. Jarburg seems to be inhabited by jars! The can be targeted, but don't seem hostile. 
 
 ## Caves
 ### Stormfront Catacombs
