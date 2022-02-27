@@ -35,7 +35,10 @@ There are archers on both sides (somewhat hidden), and a tempting item in the mi
 
 ## Stormhill Shack [(4)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 
-Follow the road through Stormgate, and up the hill. There is a spot of grace, and a shack with a young woman, who has very creepy things to say about her friends, who have all been turned into Chimera. Keep taking to her and she'll give you a quest to find them, and tell them she misses them. 
+Follow the road through Stormgate, and up the hill. There is a spot of grace, and a shack with a young woman, who has very creepy things to say about her friends, who have all been turned into Chimera. 
+
+### Quest: Chimeras
+Keep taking to woman in shack, and she'll give you a quest to find her Chimera friends, and tell them she misses them. 
 
 _I came back later, and she was gone- leaving behind flowers and a Golden Seed. I'm guessing she went to have her legs and arms cut off and added to a spider, which is sad! I haven't been able to find the Chimeras. -Taija_
 
