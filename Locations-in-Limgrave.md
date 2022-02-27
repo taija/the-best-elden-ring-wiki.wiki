@@ -49,6 +49,10 @@ Further up the hill are more enemies. Three have shields and one is just a goon.
 ## Stormhill
 Follow the road through Stormgate to enter Stormhill. To the west are a set of ruins. Be careful, there is a large stone giant there. He will look inanimate but pop up as soon as you approach.
 
+The stone giant has impressive range but is slow. You can get a couple hits in when he gets up. Attacking his legs is effective but you have to watch out for him pounding the ground with his weapon. If you have ranged ammo, this is effective to whittle down his health. Other than that, dodge his swipes by staying out of range and charge in for some hits while he recovers. If you find yourself close when he is pounding down with his weapon, just hope you aren't affected by the burst of his pound. It's a two-fold attack. Damage on the way down and damage when he pulls the weapon up. He does not drop anything once defeated. Lame.
+
+You can now go to the ruins. Approach them on the right side to find a path that leads up. Go up the ruins. At the furthest side of the top is an NPC sitting cross-legged. Pick up the item they hold. It is the gesture **Crossed Legs**.
+
 Follow the road straight. You will encounter a pack of wolves. After killing the wolves continue straight until you see a shack on the right. 
 
 ## Stormhill Shack [(4)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
