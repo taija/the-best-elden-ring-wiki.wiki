@@ -8,10 +8,10 @@ Explore the area around the castle you just came out of.
     * Erdleaf Flower - used to craft Furlcalling finger remedy, which must be used to activate multiplayer
 
 
-## Church of Elleh
+## Church of Elleh [(2)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 Merchant and smithing
 
-## Gatefront Ruins
+## Gatefront Ruins [(3)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 There is a large camp found by following the main road from 'The first step', after 'the church of Elleh'. Most of the folks are pretty easy, but there is one guard on patrol in the middle who is much stronger. In the middle of camp is a cellar with very useful stuff- don't miss! There are no hostiles in cellar. Open the chest to receive **Ash of War: Storm Stomp** and a **Whetstone Knife**. You can now add Ashes of War to your armaments when you visit a discovered site of grace. There is also a **map of Limgrave West** you discover at an obelisk in the middle of camp, which is really handy.
 
 Toward the back of the camp are two carriages, one on the back left and one on the back right. Each is guarded by a guard who is relatively easy to dispatch. You can sneak up behind both of them to visceral attack and kill in one hit. Be wary of other patrol guards who might discover you, though they are also pretty easy to kill.
@@ -28,29 +28,29 @@ Behind the camp there is a **Site of Grace**. Discover it. You will activate a c
     * Clear the mid-back of soldiers. Most are on active patrol and will move around. The stronger one (indicated above), is best engaged 1v1. By this time you should hope to have gained a two-handed weapon. Equip it to break his shield easier.
     * If you choose to enter the camp through the right, you will encounter three (3) guards and a dog on the right. One of the guards does not move while the other two do, one of them with a dog.
 
-## Stormgate
+## Stormgate [(3)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 Found by going left at the fork where Gatefront Ruins is located. 
 
 There are archers on both sides (somewhat hidden), and a tempting item in the middle. Look up!! There is a huge troll far above who will jump down as soon as you approach. You can lure him out through the gate to fight, but rushing through on your horse is a better bet!
 
-## Stormhill Shack
+## Stormhill Shack [(4)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 
 Follow the road through Stormgate, and up the hill. There is a spot of grace, and a shack with a young woman, who has very creepy things to say about her friends, who have all been turned into Chimera. Keep taking to her and she'll give you a quest to find them, and tell them she misses them. 
 
 _I came back later, and she was gone- leaving behind flowers and a Golden Seed. I'm guessing she went to have her legs and arms cut off and added to a spider, which is sad! I haven't been able to find the Chimeras. -Taija_
 
-## Stormhill Castle
+## Stormhill Castle [(5)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 This is the main boss area. Follow the road from Stormhill Shack up and east. There are guards. Once you get the the big hill, be VERY CAREFUL! There is a guard at the very top of the hill with a fireball launcher thing.
 
 Recommended route:
 As soon as you go around the horseshoe, leave the road, going left. Go through the bushes, picking off guards, until you get to the top of the hill. Then, take out the guard with the artillery, and go through the gate
 
-## Bridge to Lake Facing Cliffs
+## Bridge to Lake Facing Cliffs [(11)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 Instead of following the main road as it curves left after leaving Stormhill Shack, you can go straight instead. There is a trail, which opens up to a road again soon! There is a bridge with a gargoyle woman who will read your fortune. 
 
 At the end of the bridge there's an item. If you look the the left, you can drop down, and there is a trail that continues. Follow this. There are two wolfpacks at different places, so be careful!
 
-Once you get to the top you'll find a place of grace, along with the Church of Irith, with a fellow who can teach you some spells. 
+Once you get to the top you'll find a place of grace, along with the Church of Irith [(12)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps), with a fellow who can teach you some spells. 
 
 There is also a doorway to the castle. There are some items, and a ladder up to a throne room, but the door to the rest of the area seems locked. 
 
@@ -58,7 +58,7 @@ There is also a doorway to the castle. There are some items, and a ladder up to 
 
 From Church of Irith, follow the road northwest.  There is a sign in this area with three humanoid mobs on all fours. They do a bunch of damage, but there is a map at the base of the sign if you beat them. **TO DO - add detail.**
 
-## Liurnia Highway North
+## Liurnia Highway North [(13)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 
 You can cut through Liurnia Lake from Liurnia Lake shore. You may also be able to get in from the south. There is set of ruines (purified ruines), with an underground area like the other ones. It is hidden under a plank door - rolling will break it and let you through. 
 
@@ -70,7 +70,7 @@ Keep going on past Liurnia highway north.
 From Gate Town Bridge campfire, go due east. At the base of the cliffs, there is a whirlwhind thing. Get on your horse, go into it, and jump! It will take you to the top of the cliffs. Once you are there, there are some items nearby. Go north, and you will find a lake/bog with a mini-boss. Skirt around the west of the lake (towards the hexagonal building). On the south side of the building, you will find more cliffs, going down. There are huge platforms sticking out. With some careful horseback jumping, you can make your way to the bottom,  and find Jarburg, and a campfire. Jarburg seems to be inhabited by jars! The can be targeted, but don't seem hostile. 
 
 ## Caves
-### Stormfront Catacombs
+### Stormfront Catacombs [(6)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 In the northwest of the map (go left from church, following edge of green on map north.
 
 #### Boss: Watchdog of the old lords. 
@@ -83,5 +83,5 @@ Major attacks:
 Strategy:
 Just wait for the #3 attack, punish it, and repeat!
 
-### Tunnels of Limgrave
+### Tunnels of Limgrave [(7)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 * At the far northern point of the main body of water. Beware of giant crab in the water! Lift goes down to Tunnels of Limgrave.
