@@ -11,7 +11,7 @@ Explore the area around the castle you just came out of.
 ## Church of Elleh
 Merchant and smithing
 
-## Gatefront Ruines
+## Gatefront Ruins
 There is a large camp found by following the main road from 'The first step', after 'the church of Elleh'. Most of the folks are pretty easy, but there is one guard on patrol in the middle who is much stronger. In the middle of camp is a cellar with very useful stuff- don't miss! There are no hostiles in cellar. Open the chest to receive **Ash of War: Storm Stomp** and a **Whetstone Knife**. You can now add Ashes of War to your armaments when you visit a discovered site of grace. There is also a **map of Limgrave West** you discover at an obelisk in the middle of camp, which is really handy.
 
 Toward the back of the camp are two carriages, one on the back left and one on the back right. Each is guarded by a guard who is relatively easy to dispatch. You can sneak up behind both of them to visceral attack and kill in one hit. Be wary of other patrol guards who might discover you, though they are also pretty easy to kill.
@@ -28,6 +28,20 @@ Behind the camp there is a **Site of Grace**. Discover it. You will activate a c
     * Clear the mid-back of soldiers. Most are on active patrol and will move around. The stronger one (indicated above), is best engaged 1v1. By this time you should hope to have gained a two-handed weapon. Equip it to break his shield easier.
     * If you choose to enter the camp through the right, you will encounter three (3) guards and a dog on the right. One of the guards does not move while the other two do, one of them with a dog.
 
+## Stormgate
+Found by going left at the fork where Gatefront Ruins is located. 
+
+There are archers on both sides (somewhat hidden), and a tempting item in the middle. Look up!! There is a huge troll far above who will jump down as soon as you approach. You can lure him out through the gate to fight, but rushing through on your horse is a better bet!
+
+## Stormhill Shack
+
+Follow the road through Stormgate, and up the hill. There is a spot of grace, and a shack with a young woman, who has very creepy things to say about her friend. Keep taking to her and she'll give you a quest to find them, and tell them she misses them. I came back later, and she was gone- leaving behind flowers and a Golden Seed. I'm guessing she went to have her legs and arms cut off and added to the spider, which is sad!
+
+## Stormhill Castle
+This is the main boss area. Follow the road from Stormhill Shack up and east. There are guards. Once you get the the big hill, be VERY CAREFUL! There is a guard at the very top of the hill with a fireball launcher thing.
+
+Recommended route:
+As soon as you go around the horseshoe, leave the road, going left. Go through the bushes, picking off guards, until you get to the top of the hill. Then, take out the guard with the artillery, and go through the gate
 
 ## Caves
 ### Stormfront Catacombs
