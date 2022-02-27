@@ -54,20 +54,7 @@ Once you get to the top you'll find a place of grace, along with the Church of I
 
 There is also a doorway to the castle. There are some items, and a ladder up to a throne room, but the door to the rest of the area seems locked. 
 
-## Liurnia Lake Shore
 
-From Church of Irith, follow the road northwest.  There is a sign in this area with three humanoid mobs on all fours. They do a bunch of damage, but there is a map at the base of the sign if you beat them. **TO DO - add detail.**
-
-## Liurnia Highway North [(13)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
-
-You can cut through Liurnia Lake from Liurnia Lake shore. You may also be able to get in from the south. There is set of ruines (purified ruines), with an underground area like the other ones. It is hidden under a plank door - rolling will break it and let you through. 
-
-## Gate town bridge
-Keep going on past Liurnia highway north. 
-
-## Jarburg
-
-From Gate Town Bridge campfire, go due east. At the base of the cliffs, there is a whirlwhind thing. Get on your horse, go into it, and jump! It will take you to the top of the cliffs. Once you are there, there are some items nearby. Go north, and you will find a lake/bog with a mini-boss. Skirt around the west of the lake (towards the hexagonal building). On the south side of the building, you will find more cliffs, going down. There are huge platforms sticking out. With some careful horseback jumping, you can make your way to the bottom,  and find Jarburg, and a campfire. Jarburg seems to be inhabited by jars! The can be targeted, but don't seem hostile. 
 
 ## Caves
 ### Stormfront Catacombs [(6)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
