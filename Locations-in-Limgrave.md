@@ -78,6 +78,8 @@ As soon as you go around the horseshoe, leave the road, going left. Go through t
 
 After you clear the fireball launcher thing (and the guards around it), proceed into the castle. There is a site of grace to the left, not long after you enter the castle.
 
+You encounter Margit, the Fell Omen after you exit the first part of the castle. He originally shows as only having one weapon but can make a second appear that is both ranged and physical up close.
+
 ## Bridge to Lake Facing Cliffs [(11)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 Instead of following the main road as it curves left after leaving Stormhill Shack, you can go straight instead. There is a trail, which opens up to a road again soon! There is a bridge with a gargoyle woman who will read your fortune. 
 
