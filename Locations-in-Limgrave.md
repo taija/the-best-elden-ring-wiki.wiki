@@ -40,6 +40,15 @@ Follow the road through Stormgate, and up the hill. There is a spot of grace, an
 ## Stormhill Castle
 This is the main boss area. Follow the road from Stormhill Shack up and east. There are guards. Once you get the the big hill, be VERY CAREFUL! There is a guard at the very top of the hill with a fireball launcher thing.
 
+## Bridge to Lake Facing Cliffs
+Instead of following the main road as it curves left after leaving Stormhill Shack, you can go straight instead. There is a trail, which opens up to a road again soon! There is a bridge with a gargoyle woman who will read your fortune. 
+
+At the end of the bridge there's an item. If you look the the left, you can drop down, and there is a trail that continues. Follow this. There are two wolfpacks at different places, so be careful!
+
+Once you get to the top you'll find a place of grace, along with the Church of Irith, with a fellow who can teach you some spells. 
+
+There is also a doorway to the castle. There are some items, and a ladder up to a throne room, but the door to the rest of the area seems locked. 
+
 Recommended route:
 As soon as you go around the horseshoe, leave the road, going left. Go through the bushes, picking off guards, until you get to the top of the hill. Then, take out the guard with the artillery, and go through the gate
 
