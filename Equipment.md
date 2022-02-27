@@ -6,6 +6,20 @@ There are different items you can equip:
 * Additional Powers
 
 ## Weapons
+**Strength Weapons**
+Attributes Required
+|         | Attributes Required | Attribute Scaling | Passive Effects |
+| ------- | ------------------- | ----------------- | --------------- |
+| Lordsworn's Straight Sword (Base) | <table> <thead> <tr> <th> Str </th> <th> Dex </th> <th> Int </th> <th> Fai </th> <th> Arc </th> </thead> <tbody> <tr> <td> 10 </td> <td> 10 </td> <td> 0 </td> <td> 0 </td> <td> 0 </td> </tbody> </table> | <table> <thead> <tr> <th> Str </th> <th> Dex </th> <th> Int </th> <th> Fai </th> <th> Arc </th> </thead> <tbody> <tr> <td> D </td> <td> D </td> <td> 0 </td> <td> 0 </td> <td> 0 </td> </tbody> </table> | None |
+| Lordsworn's Greatsword (Base) | <table> <thead> <tr> <th> Str </th> <th> Dex </th> <th> Int </th> <th> Fai </th> <th> Arc </th> </thead> <tbody> <tr> <td> 16 </td> <td> 10 </td> <td> 0 </td> <td> 0 </td> <td> 0 </td> </tbody> </table> | <table> <thead> <tr> <th> Str </th> <th> Dex </th> <th> Int </th> <th> Fai </th> <th> Arc </th> </thead> <tbody> <tr> <td> D </td> <td> D </td> <td> 0 </td> <td> 0 </td> <td> 0 </td> </tbody> </table> | None |
+| Greataxe (Base) | <table> <thead> <tr> <th> Str </th> <th> Dex </th> <th> Int </th> <th> Fai </th> <th> Arc </th> </thead> <tbody> <tr> <td> 30 </td> <td> 8 </td> <td> 0 </td> <td> 0 </td> <td> 0 </td> </tbody> </table> | <table> <thead> <tr> <th> Str </th> <th> Dex </th> <th> Int </th> <th> Fai </th> <th> Arc </th> </thead> <tbody> <tr> <td> D </td> <td> D </td> <td> 0 </td> <td> 0 </td> <td> 0 </td> </tbody> </table> | None |
+
+**Dexterity Weapons**
+|         | Attributes Required | Attribute Scaling | Passive Effects |
+| ------- | ------------------- | ----------------- | --------------- |
+| Quality Uchigatana (Base) | <table> <thead> <tr> <th> Str </th> <th> Dex </th> <th> Int </th> <th> Fai </th> <th> Arc </th> </thead> <tbody> <tr> <td> 11 </td> <td> 15 </td> <td> 0 </td> <td> 0 </td> <td> 0 </td> </tbody> </table> | <table> <thead> <tr> <th> Str </th> <th> Dex </th> <th> Int </th> <th> Fai </th> <th> Arc </th> </thead> <tbody> <tr> <td> D </td> <td> D </td> <td> 0 </td> <td> 0 </td> <td> 0 </td> </tbody> </table> | Causes blood loss buildup |
+| Forked Hatchet (Base) | <table> <thead> <tr> <th> Str </th> <th> Dex </th> <th> Int </th> <th> Fai </th> <th> Arc </th> </thead> <tbody> <tr> <td> 9 </td> <td> 14 </td> <td> 0 </td> <td> 0 </td> <td> 0 </td> </tbody> </table> | <table> <thead> <tr> <th> Str </th> <th> Dex </th> <th> Int </th> <th> Fai </th> <th> Arc </th> </thead> <tbody> <tr> <td> D </td> <td> D </td> <td> 0 </td> <td> 0 </td> <td> 0 </td> </tbody> </table> | Causes blood loss buildup |
+| Quality Flail (Base) | <table> <thead> <tr> <th> Str </th> <th> Dex </th> <th> Int </th> <th> Fai </th> <th> Arc </th> </thead> <tbody> <tr> <td> 10 </td> <td> 18 </td> <td> 0 </td> <td> 0 </td> <td> 0 </td> </tbody> </table> | <table> <thead> <tr> <th> Str </th> <th> Dex </th> <th> Int </th> <th> Fai </th> <th> Arc </th> </thead> <tbody> <tr> <td> D </td> <td> D </td> <td> 0 </td> <td> 0 </td> <td> 0 </td> </tbody> </table> | Causes blood loss buildup |
 
 ## Consumables
 <dl>
