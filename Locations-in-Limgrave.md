@@ -35,7 +35,9 @@ There are archers on both sides (somewhat hidden), and a tempting item in the mi
 
 ## Stormhill Shack
 
-Follow the road through Stormgate, and up the hill. There is a spot of grace, and a shack with a young woman, who has very creepy things to say about her friend. Keep taking to her and she'll give you a quest to find them, and tell them she misses them. I came back later, and she was gone- leaving behind flowers and a Golden Seed. I'm guessing she went to have her legs and arms cut off and added to the spider, which is sad!
+Follow the road through Stormgate, and up the hill. There is a spot of grace, and a shack with a young woman, who has very creepy things to say about her friends, who have all been turned into Chimera. Keep taking to her and she'll give you a quest to find them, and tell them she misses them. 
+
+_I came back later, and she was gone- leaving behind flowers and a Golden Seed. I'm guessing she went to have her legs and arms cut off and added to a spider, which is sad! I haven't been able to find the Chimeras. -Taija_
 
 ## Stormhill Castle
 This is the main boss area. Follow the road from Stormhill Shack up and east. There are guards. Once you get the the big hill, be VERY CAREFUL! There is a guard at the very top of the hill with a fireball launcher thing.
