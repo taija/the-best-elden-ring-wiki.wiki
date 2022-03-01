@@ -32,10 +32,13 @@ Rows along in a boat, and summons in enemies.
 ### Quest: Artist's Shack
 The painting found in artists shack seems to indicate that you can find something by going to the location depicted. 
 
-## Carian Study Hall
+## Eastern Tableland
 From Artist's Shack, go north, crossing the spike of rock that forms a natural bridge. Keep an eye out for the sheep- they do something funny!
 
-Loop around to the right (east), looking for a way down towards the base of the huge tower. There are several groups of 'fire priests' - one dude with a large staff that does mid-range damage, accompanied by wizened women with less powerful versions of the weapon. 
+Loop around to the right (east), and there is a campfire on the northeastern 'corner' of the plateau. 
+
+## Carian Study Hall
+From the Eastern Tableland save, move southeast for a way down towards the base of the huge tower. There are several groups of 'fire priests' - one dude with a large staff that does mid-range damage, accompanied by wizened women with less powerful versions of the weapon. 
 
 Through a patch of purple flowers, you will find the entrance to the tower. There is a campfire inside. 
 
@@ -55,6 +58,32 @@ This circular balcony has an item to the right- a large group of summoned swords
 To the right is a ladder, also guarded by a few appearing blue folks. 
 
 Going up the ladder will bring you to the rafters. There are a few rats- be careful- they pack a punch, and can push you off. Second ladder goes up to the next level of rafters. Based on notes, it looks like spiral stairs lower down, and can be accessed from here. Maybe the main mage has an item that goes on the alter?
+
+## Eastern Linuria Lake Shore
+
+From Eastern Tableland, act like you are going to Carian Study Hall, but cut west through the gap in the cliffs. Go past several wolf packs to the shore of the lake for another fire!
+
+## Ainsel River Well
+
+From Eastern Tableland, head east making your way down off the plateau, then go north. You will see a tower with a flame-covered giant guarding it. He can easily be sneaked past (I went west around him).
+
+Inside the tower is an elevator going down into a huge tunnel system. You will find a spot of grace in the main chamber.
+
+### River Well Tunnel System
+
+After the first fire, go downhill and right to find an item. Be careful- giant ants are all over the place, and one will drop down. 
+
+Go back the way you came (or left from the main chamber), and you'll see a cave opening surrounded by ants. Shoot them one at a time to lure them down and kill them. 
+
+Going through the tunnel, beware of ant on right who will spray poison.
+
+Then there are two more on the left (patrolling). The right split looks safe, but has two more on the ceiling! 
+
+Continue to a cave with lots of bodies- there is another ant back in a corner, with an item.
+
+Through the next tunnel is a large, safe chamber with some items. Go up the stairs and across the bridge/balcony to find another fire!
+
+Just before the fire is a door, with an elevator going down to a large room with a ton of tough enemies. 
 
 ## Jarburg
 
