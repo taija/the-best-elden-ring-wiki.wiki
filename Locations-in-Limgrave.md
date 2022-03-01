@@ -28,6 +28,21 @@ Behind the camp there is a **Site of Grace**. Discover it. You will activate a c
     * Clear the mid-back of soldiers. Most are on active patrol and will move around. The stronger one (indicated above), is best engaged 1v1. By this time you should hope to have gained a two-handed weapon. Equip it to break his shield easier.
     * If you choose to enter the camp through the right, you will encounter three (3) guards and a dog on the right. One of the guards does not move while the other two do, one of them with a dog.
 
+
+## Agheel Lake North
+This location is north of Agheel Lake (surprise, surprise) . It it just southeast of the Gatefront Ruins. There will be a telescope you can use to see the entire surrounding area and do some location scouting. Go past the telescope to a bridge. There is a soldier on horseback. Get rid of him.
+
+After you pass the bridge you should see two massive trolls pulling a carriage. The trolls are not as intimidating as they look, but be careful about the soldiers who accompany the trolls. They can make or break the fight. If you clear the trolls and are able to access the carriage, open the chest and retrieve its contents.
+
+Further south of the lake is another site of grace. This is Agheel Lake South.
+
+## Agheel Lake South
+This area contains a mix of large crabs and soldiers fighting other enemies. Follow the site of grace direction. You will go up a hill that has large, vertical, snake-like things at the top. They are just stacked rocks.They can be destroyed to farm ruin fragments. They will not attack you, however. What they do is point to a bowl. In the middle of the bowl is a glowing circle. This allows you to Enter evergaol. Think of this place like a gladiator arena. It's tough.
+
+## Evergaol
+A gladiator arena where low-level players go to die. It's brutally tough in there. Best to level up and perfect your skills first.
+
+
 ## Stormgate [(3)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 Found by going left at the fork where Gatefront Ruins is located.
 
