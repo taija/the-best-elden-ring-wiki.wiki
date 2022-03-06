@@ -125,14 +125,14 @@ Northeast Limgrave. There is an apparition sitting outside you can talk to who w
 
 The main grunts in the catacombs are skeletons that can regenerate if you don't break their torso after you deplete them of health. Make sure you strike their torso when it's on the ground!
 
-Fight your way through the catacombs and pull the lever that opens the door that was to your right as you walked down the first set of stairs. Go back to the door and open it. Proceed to the boss, the *Black Knife Assassin*
+Fight your way through the catacombs and pull the lever that opens 8the door that was to your right as you walked down the first set of stairs. Go back to the door and open it. Proceed to the boss, the *Black Knife Assassin**.
 
 ### Boss: Black Knife Assassin
 This dungeon boss is quick and good at dodging attacks. It will easily dodge your strike if you try to engage then take advantage with a flurry of strikes themselves. Best strategy is to wait until they start their attack then spam your own strikes.
 
-The reward for beating them is the *Assassin's Crimson Dagger*
+The reward for beating them is the **Assassin's Crimson Dagger**.
 
-Don't forget the chest toward the back of the room! It contains *deathroot*
+Don't forget the chest toward the back of the room! It contains **deathroot**.
 
 ### Tunnels of Limgrave [(7)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 * At the far northern point of the main body of water. Beware of giant crab in the water! Lift goes down to Tunnels of Limgrave.
