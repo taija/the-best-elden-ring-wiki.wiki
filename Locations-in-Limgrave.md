@@ -7,7 +7,6 @@ Explore the area around the castle you just came out of.
 * You will also encounter common flowers to use in crafting
     * Erdleaf Flower - used to craft Furlcalling finger remedy, which must be used to activate multiplayer
 
-
 ## Church of Elleh [(2)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 Merchant and smithing
 
@@ -41,6 +40,13 @@ This area contains a mix of large crabs and soldiers fighting other enemies. Fol
 
 ## Evergaol
 A gladiator arena where low-level players go to die. It's brutally tough in there. Best to level up and perfect your skills first.
+
+## Central Limgrave - Southeast Section
+The SE section of Limgrave contains a lot of bats and items. Go around some cliffs to find a smithing stone. It is located on a body that overlooks a death drop. Continue SE until you find a Site of Grace, located more toward the south. It is on a cliff above beaches. Melana will appear and talk to you about the **Roundtable Hold**, a gathering place of Tarnished champions.
+
+Continuing further south in Limgrave sees you encounter hordes of grunts and soldiers. Some of them might be attacking each other. You can let them fight or engage a few at a time. Continue more south to pick up some crab eggs just before a cliff. Continue down and clear enemies. Pick up a ruin fragment.
+
+Go down a path to the right to find **Trinas Lily**. There is a small gap you can jump with your horse. If you jump it you will be on the **Weeping Cliff** and in a new map section.
 
 
 ## Stormgate [(3)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
@@ -85,6 +91,20 @@ Keep taking to woman in shack, and she'll give you a quest to find her Chimera f
 
 _I came back later, and she was gone- leaving behind flowers and a Golden Seed. I'm guessing she went to have her legs and arms cut off and added to a spider, which is sad! I haven't been able to find the Chimeras. -Taija_
 
+## Warmaster's Shack
+Located immediate east of Stormhill shack. You will have to follow the road for awhile but will come upon it after encountering two strong solders. Fortunately, there is a Site of Grace. Activate it then walk towards the shack. Talk to the man inside. He is **Knight Bernahl**. Berahl will teach you skills in exchange for runes.
+
+## East of Warmaster's Shack
+Continue east past the Warmaster's Shack until you see a castle. Here you can pick up **Duelists Furled Finger** to enable competitive multiplayer. Before you pick it up you will likely encounter an NPC who invades you. While strong, they will not regenerate health.
+
+After picking up the Duelists Furled Finger, continue NE on the road. You will hear an NPC asking for help because they are stuck. Go up the rocks on the right to find a pot man! It's **Alexander the Iron Fist**. Help him or don't help him. He will asked to be struck hard in the back to be dislodged from a hole. If you help him, he will give you the **triumphant delight gesture**. If you continue to talk to him he will give you **exalted flesh** and reveal that he plans to continue to journey east to **Redmane Caste** at the Southern edge of the **Scarlet Rot Blighted Caelid Wilds**.
+
+After you talk with Alexander the Iron Fist, continue straight to a bog. There will be a giant land octopus. Kill it by targeting its beak. If you attack other parts of the body it will hardly receive any damage.
+
+Continue south and you will see a giant. Kill him but avoid falling off the cliffs. If you fall off the cliffs, you'll be back in Limgrave proper.
+
+Once you kill the giant, head back to where Alexander the Iron Fist was. Go back down the rocks to a road below. Continue east to a Site of Grace. Proceed to a bridge where you see a big NPC smashing their head. They look intimidating but they are easy to kill. Kill it to receive **sanctuary stone**. Continue east to a section of Limgrave that is still shaded on the map. This is **East Limgrave**.
+
 ## Stormhill Castle [(5)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 This is the main boss area. Follow the road from Stormhill Shack up and east. There are guards. Once you get the the big hill, be VERY CAREFUL! There is a guard at the very top of the hill with a fireball launcher thing.
 
@@ -103,8 +123,6 @@ At the end of the bridge there's an item. If you look the the left, you can drop
 Once you get to the top you'll find a place of grace, along with the Church of Irith [(12)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps), with a fellow who can teach you some spells. 
 
 There is also a doorway to the castle. There are some items, and a ladder up to a throne room, but the door to the rest of the area seems locked. 
-
-
 
 ## Caves
 ### Stormfront Catacombs [(6)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
