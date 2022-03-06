@@ -92,7 +92,7 @@ Keep taking to woman in shack, and she'll give you a quest to find her Chimera f
 _I came back later, and she was gone- leaving behind flowers and a Golden Seed. I'm guessing she went to have her legs and arms cut off and added to a spider, which is sad! I haven't been able to find the Chimeras. -Taija_
 
 ## Warmaster's Shack
-Located immediate east of Stormhill shack. You will have to follow the road for awhile but will come upon it after encountering two strong solders. Fortunately, there is a Site of Grace. Activate it then walk towards the shack. Talk to the man inside. He is **Knight Bernahl**. Berahl will teach you skills in exchange for runes.
+Located immediate east of Stormhill shack. You will have to follow the road for awhile but will come upon it after encountering two strong solders. Fortunately, there is a Site of Grace. Activate it then walk towards the shack. Talk to the man inside. He is **Knight Bernahl**. Bernahl will teach you skills in exchange for runes.
 
 ## East of Warmaster's Shack
 Continue east past the Warmaster's Shack until you see a castle. Here you can pick up **Duelists Furled Finger** to enable competitive multiplayer. Before you pick it up you will likely encounter an NPC who invades you. While strong, they will not regenerate health.
@@ -103,7 +103,17 @@ After you talk with Alexander the Iron Fist, continue straight to a bog. There w
 
 Continue south and you will see a giant. Kill him but avoid falling off the cliffs. If you fall off the cliffs, you'll be back in Limgrave proper.
 
-Once you kill the giant, head back to where Alexander the Iron Fist was. Go back down the rocks to a road below. Continue east to a Site of Grace. Proceed to a bridge where you see a big NPC smashing their head. They look intimidating but they are easy to kill. Kill it to receive **sanctuary stone**. Continue east to a section of Limgrave that is still shaded on the map. This is **East Limgrave**.
+Once you kill the giant, head back to where Alexander the Iron Fist was. Go back down the rocks to a road below. Continue east to a Site of Grace. Proceed to a bridge where you see a big NPC smashing their head. They look intimidating but they are easy to kill. Kill it to receive **sanctuary stone**. Continue east to a section of Limgrave that is still shaded on the map. This is **Limgrave East**.
+
+## Limgrave East
+The Limgrave East map fragment is located in a forest that is directly east of the Gatefront Ruins. You can access it by following a road that goes East -> Northeast -> Southeast OR simply follow the road East and then jump down some cliffs (safely) until you're in a forest.
+
+Search through the forest until you see an obelisk with an item at its base. This is the **Limgrave east map fragment**. There will also be a massive bear scratching a tree, but it will not notice you while you pick up the map. There is also an item near the bear. Quickly pick it up and run away. It is the **Nomad Warrior's Cookbook 4**.
+
+Continue NW on the road until you find the **Sofria River Well**. You can activate the lift to go far down to the **Sofria River**.
+
+### Sofria River
+This is an area with powerful enemies and a lot of runes. The enemies are slow but strong. Try and draw one out at a time as it is easy to take them on 1v1.
 
 ## Stormhill Castle [(5)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 This is the main boss area. Follow the road from Stormhill Shack up and east. There are guards. Once you get the the big hill, be VERY CAREFUL! There is a guard at the very top of the hill with a fireball launcher thing.
