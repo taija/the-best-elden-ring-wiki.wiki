@@ -44,6 +44,8 @@ A gladiator arena where low-level players go to die. It's brutally tough in ther
 ## Central Limgrave - Southeast Section
 The SE section of Limgrave contains a lot of bats and items. Go around some cliffs to find a smithing stone. It is located on a body that overlooks a death drop. Continue SE until you find a Site of Grace, located more toward the south. It is on a cliff above beaches. Melana will appear and talk to you about the **Roundtable Hold**, a gathering place of Tarnished champions.
 
+After you go to the roundtable, go back to the first NPC you encounter in Limgrave. Talk with them to try and earn a seat at the roundtable. You must acquire a **Great Rune** to do this. Request audience with two fingers in the inner chamber. Defeating Godrick gives you the great rune and remembrance of the grafted. Restore power of great runes at **divine towers**. 
+
 Continuing further south in Limgrave sees you encounter hordes of grunts and soldiers. Some of them might be attacking each other. You can let them fight or engage a few at a time. Continue more south to pick up some crab eggs just before a cliff. Continue down and clear enemies. Pick up a ruin fragment.
 
 Go down a path to the right to find **Trinas Lily**. There is a small gap you can jump with your horse. If you jump it you will be on the **Weeping Cliff** and in a new map section.
@@ -124,6 +126,8 @@ As soon as you go around the horseshoe, leave the road, going left. Go through t
 After you clear the fireball launcher thing (and the guards around it), proceed into the castle. There is a site of grace to the left, not long after you enter the castle.
 
 You encounter Margit, the Fell Omen after you exit the first part of the castle. He originally shows as only having one weapon but can make a second appear that is both ranged and physical up close.
+
+Defeat Margin the Fell Omen to receive Talisman Pouch and 9,000 runes. Activate the sign of grace.
 
 ## Bridge to Lake Facing Cliffs [(11)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 Instead of following the main road as it curves left after leaving Stormhill Shack, you can go straight instead. There is a trail, which opens up to a road again soon! There is a bridge with a gargoyle woman who will read your fortune. 
