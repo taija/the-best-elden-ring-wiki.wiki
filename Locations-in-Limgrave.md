@@ -117,6 +117,16 @@ Continue NW on the road until you find the **Sofria River Well**. You can activa
 ### Sofria River
 This is an area with powerful enemies and a lot of runes. The enemies are slow but strong. Try and draw one out at a time as it is easy to take them on 1v1.
 
+### Gael Tunnel
+Located in the NE portion of East Limgrave. Encounter Alexander the Iron Fist in the tunnel. Passing through the road should lead to Caelid Wilds but the passage appears to be blocked. Hitting Alexander the Iron Fist makes him an enemy. If you kill him you get a raw meat dumpling.
+
+There is no hidden path that allows you to pass through the tunnels. You must go around.
+
+### Smoldering Church
+NE portion of East Limgrave. Go up a hill that leads to a sculpture park of swords. There are ruins to the left that emit red sparks from the ground, and a site of grace. This is the Smoldering Church. Pick up a missionary's cookbook and nomad cookbook.
+
+Go further up the hill to reach Caelid. Before you reach Caelid go left toward the smaller Erdtree. You will encounter enemies with spears who can be stealth-like and drop to surprise you. They're easy enough to kill but there are a lot of them. The Erdtree is protected by an **Erdtree Avatar**. They are very strong.
+
 ## Stormhill Castle [(5)](https://github.com/taija/the-best-elden-ring-wiki/wiki/Maps)
 This is the main boss area. Follow the road from Stormhill Shack up and east. There are guards. Once you get the the big hill, be VERY CAREFUL! There is a guard at the very top of the hill with a fireball launcher thing.
 
